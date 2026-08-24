@@ -2,6 +2,11 @@ export const metadata: Metadata = {
   metadataBase: new URL("https://www.tradesidekicks.com"),
   title: "TradeSidekicks | Built for the people that build everything else",
   description: "The automated front-desk and AI voice receptionist engineered specifically for trade contractors.",
+  icons: {
+    icon: "/logo.png",
+    shortcut: "/logo.png",
+    apple: "/logo.png",
+  },
   openGraph: {
     title: "TradeSidekicks",
     description: "Built for the people that build everything else.",
