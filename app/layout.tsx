@@ -1,9 +1,3 @@
-import type { Metadata } from "next";
-import { Inter } from "next/font/google";
-import "./globals.css";
-
-const inter = Inter({ subsets: ["latin"] });
-
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.tradesidekicks.com"),
   title: "TradeSidekicks | Built for the people that build everything else",
@@ -15,7 +9,7 @@ export const metadata: Metadata = {
     siteName: "TradeSidekicks",
     images: [
       {
-        url: "/logo.png",
+        url: "https://www.tradesidekicks.com/logo.png",
         width: 1200,
         height: 630,
         alt: "TradeSidekicks Logo",
@@ -28,18 +22,6 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "TradeSidekicks",
     description: "Built for the people that build everything else.",
-    images: ["/logo.png"],
+    images: ["https://www.tradesidekicks.com/logo.png"],
   },
 };
-
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
-  return (
-    <html lang="en">
-      <body className={inter.className}>{children}</body>
-    </html>
-  );
-}
